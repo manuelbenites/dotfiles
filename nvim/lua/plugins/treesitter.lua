@@ -4,10 +4,9 @@ return {
   config = function()
     local configs = require("nvim-treesitter.configs")
     configs.setup({
-      ensure_installed = { "lua", "html", "css", "javascript", "typescript", "tsx" },
+      ensure_installed = { "lua", "html", "css", "javascript", "typescript", "tsx", "python" },
       highlight = { enable = true },
       indent = { enable = true }
     })
   end
 }
-

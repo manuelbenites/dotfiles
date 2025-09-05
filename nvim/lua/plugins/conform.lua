@@ -4,7 +4,7 @@ return {
     require("conform").setup({
       formatters = {
         lua = { "stylua" },
-        javascript = { "prettierd", "prettier", stop_after_first = true }
+        javascript = { "prettierd", "prettier", stop_after_first = true },
       },
       format_after_save = {
         lsp_fallback = true,
